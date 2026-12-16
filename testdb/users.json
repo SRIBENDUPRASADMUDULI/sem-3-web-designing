@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Aarav Sharma",
+    "email": "aarav.sharma@example.com",
+    "age": 28,
+    "active": true,
+    "address": { "city": "Ghaziabad", "state": "Uttar Pradesh", "pincode": "201001" },
+    "skills": ["python", "mongodb", "docker"],
+    "salary": 85000,
+    "joinedAt": { "$date": "2023-01-15T09:30:00Z" }
+  },
+  {
+    "name": "Priya Verma",
+    "email": "priya.verma@example.com",
+    "age": 34,
+    "active": true,
+    "address": { "city": "Delhi", "state": "Delhi", "pincode": "110001" },
+    "skills": ["javascript", "react", "node"],
+    "salary": 120000,
+    "joinedAt": { "$date": "2021-06-01T10:00:00Z" }
+  },
+  {
+    "name": "Rohan Gupta",
+    "email": "rohan.gupta@example.com",
+    "age": 22,
+    "active": false,
+    "address": { "city": "Noida", "state": "Uttar Pradesh", "pincode": "201301" },
+    "skills": ["java", "sql"],
+    "salary": 45000,
+    "joinedAt": { "$date": "2024-03-20T08:15:00Z" }
+  },
+  {
+    "name": "Sneha Iyer",
+    "email": "sneha.iyer@example.com",
+    "age": 30,
+    "active": true,
+    "address": { "city": "Bengaluru", "state": "Karnataka", "pincode": "560001" },
+    "skills": ["python", "machine learning", "sql"],
+    "salary": 140000,
+    "joinedAt": { "$date": "2020-09-10T11:45:00Z" }
+  },
+  {
+    "name": "Vikram Singh",
+    "email": "vikram.singh@example.com",
+    "age": 41,
+    "active": true,
+    "address": { "city": "Jaipur", "state": "Rajasthan", "pincode": "302001" },
+    "skills": ["go", "kubernetes", "mongodb"],
+    "salary": 175000,
+    "joinedAt": { "$date": "2018-02-25T07:00:00Z" }
+  },
+  {
+    "name": "Ananya Das",
+    "email": "ananya.das@example.com",
+    "age": 26,
+    "active": false,
+    "address": { "city": "Kolkata", "state": "West Bengal", "pincode": "700001" },
+    "skills": ["figma", "css", "javascript"],
+    "salary": 60000,
+    "joinedAt": { "$date": "2022-11-05T12:30:00Z" }
+  },
+  {
+    "name": "Karan Mehta",
+    "email": "karan.mehta@example.com",
+    "age": 37,
+    "active": true,
+    "address": { "city": "Mumbai", "state": "Maharashtra", "pincode": "400001" },
+    "skills": ["c++", "python", "aws"],
+    "salary": 160000,
+    "joinedAt": { "$date": "2019-07-18T09:00:00Z" }
+  },
+  {
+    "name": "Meera Nair",
+    "email": "meera.nair@example.com",
+    "age": 29,
+    "active": true,
+    "address": { "city": "Kochi", "state": "Kerala", "pincode": "682001" },
+    "skills": ["mongodb", "node", "typescript"],
+    "salary": 95000,
+    "joinedAt": { "$date": "2022-04-12T10:20:00Z" }
+  }
+]
